@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti ❤️</title>
+<style>
+    body {
+        background-color: #ffe6eb;
+        text-align: center;
+        font-family: Arial;
+        margin-top: 100px;
+    }
+
+    h1 {
+        color: #d6336c;
+    }
+
+    p {
+        font-size: 20px;
+    }
+.corazon {
+    font-size: 60px;
+    animation: latido 1s infinite;
+}
+
+@keyframes latido {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+
+ </style>
+
+</head>
+<body>
+
+    <h1>Hola Mi reina ❤️</h1>
+    <p>Esta carta la hice programando, solo para ti.</p>
+<div class="corazon">❤️</div>
+<button onclick="mostrarMensaje()">Haz clic aquí 💌</button>
+
+<p id="mensaje"></p>
+
+
+<script>
+    function mostrarMensaje() {
+        document.getElementById("mensaje").innerText =
+            "Te amo más de lo que las palabras pueden decir, Mi niña grosera 💖";
+    }
+</script>
+</body>
+</html>
